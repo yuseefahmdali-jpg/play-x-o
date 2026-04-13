@@ -1,0 +1,9 @@
+D:\برمجة c#\X and o\X and o\bin\Debug\X and o.exe.config
+D:\برمجة c#\X and o\X and o\bin\Debug\X and o.exe
+D:\برمجة c#\X and o\X and o\bin\Debug\X and o.pdb
+D:\برمجة c#\X and o\X and o\obj\Debug\X and o.csprojResolveAssemblyReference.cache
+D:\برمجة c#\X and o\X and o\obj\Debug\X_and_o.Form1.resources
+D:\برمجة c#\X and o\X and o\obj\Debug\X_and_o.Properties.Resources.resources
+D:\برمجة c#\X and o\X and o\obj\Debug\X and o.csproj.GenerateResource.Cache
+D:\برمجة c#\X and o\X and o\obj\Debug\X and o.exe
+D:\برمجة c#\X and o\X and o\obj\Debug\X and o.pdb
